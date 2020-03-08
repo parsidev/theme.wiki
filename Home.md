@@ -16,5 +16,3 @@ Features:
 
 Check the [Documentation](https://github.com/parsidev/theme/wiki/1.-Installation)
 
-If you are upgrading from v1.x please read the [migration guide](https://github.com/parsidev/laravel-theme/wiki/Migrating-from-v1.x)
-
